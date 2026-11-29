@@ -1,16 +1,13 @@
-# React + Vite
+# Fogoncito - Etapa 5 (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación reconstruida con React + Vite.
 
-Currently, two official plugins are available:
+## Cómo ejecutar
+1. Clonar el repositorio.
+2. Ejecutar `npm install` para instalar dependencias.
+3. Ejecutar `npm run dev` para levantar el servidor local.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Capturas
+<img width="1800" height="651" alt="filtro" src="https://github.com/user-attachments/assets/5e9dae7f-d2d4-4615-935a-8f9b91be0af7" />
+<img width="1800" height="847" alt="mensaje-exito" src="https://github.com/user-attachments/assets/0862f151-dc4a-46a1-b285-82ba91bb6a00" />
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
